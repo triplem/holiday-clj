@@ -1,0 +1,35 @@
+#+title: README
+#+category: README
+
+* (German) Holidays
+
+This is a library to calculate German Holidays (after 1990) in clojure.
+
+** Run Tests
+
+clj -X:test
+
+** Helpful Things
+
+*** Emacs/ CIDER
+
+I am using [[https://github.com/doomemacs][Doom Emacs]] using the [[https://docs.cider.mx/cider/index.html][CIDER Mode]]. A detailed description on these tools is written by [[https://ross-hagan.com/blog/weekend-with-doom-emacs-clojure][Roos Hagen]]. Some necessary Keybindings are explained in there as well.
+Note that the [[https://github.com/clojure-emacs/clj-refactor.el][clj-refactor]] module is already included in the upstream Doom Emacs configuration, and no additional configuration is required.
+
+*** Libraries
+
+**** Easter Day Calculation
+Some of the Holidays in Germany are calculated based on the Easter-Day. This calculation is already implemented in the [[http://github.com/eivindw/clj-easter-day][easter-day]] library.
+**** Date Handling
+To determine the Holidays some date-calculation is required. This is provided by the [[https://github.com/dm3/clojure.java-time][clojure.date-time]] library.
+
+*** Algorithm
+
+**** Python German Holidays
+The [[https://github.com/dr-prodigy/python-holidays/blob/master/holidays/countries/germany.py][Python Holidays Germany]] Module was an inspiration for the calculation of the holidays.
+
+** LICENSE
+
+licensed under the [[https://mit-license.org/][MIT License]].
+
+see [[LICENSE]]
